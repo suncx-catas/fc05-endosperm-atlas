@@ -8,8 +8,8 @@ English | [中文](README_CN.md)
 
 ## Highlights
 
-- **Dual-Platform Multi-Tissue Atlas:** Profiles 12,947 metabolic features across three varieties (W5, W6, CK) and nine developmental time points—combining targeted UPLC-MS/MS for coconut water (624 metabolites, 6 stages) and untargeted UHPLC-Q-TOF-MS for kernel (12,323 features, 3 stages).
-- **Opposing Tissue Trajectories:** 8 of 12 overlapping metabolite classes move in opposite directions between liquid coconut water and solid kernel during the cellularization switch (~7 months).
+- **Dual-Platform Multi-Tissue Atlas:** Coconut-water targeted UPLC-MS/MS (624 metabolites, 2 varieties × 6 stages) plus kernel untargeted UHPLC-Q-TOF-MS (12,323 features, 3 varieties × 3 stages); platform counts overlap and are not summed into a unique-feature total (earlier "12,947 features / nine time points" corrected).
+- **Opposing Tissue Trajectories:** 8 of 12 overlapping metabolite classes move in opposite directions between liquid coconut water and solid kernel during the cellularization switch (~7 months; binomial P = 0.388, not statistically significant in isolation).
 - **Reversed Polarity of Flavonoids & Tannins:** Flavonoids and tannins are depleted in liquid endosperm (log₂ FC = −1.42 and −3.08) yet actively accumulated in solid kernel (+0.16 and +0.55 in W6), whereas amino acids, nucleotides, and organic acids follow the inverse trajectory.
 - **Actionable Harvest Optimization Calendar:** Temporal profiling of 173 flavor- and nutrition-relevant compounds defines quantitative harvest windows—6–8 months for beverage-grade water (7.5–8.2 Brix°), 10–12 months for functional water (peak free amino acids), and 12 months for virgin coconut oil (peak lipids + phenolics).
 
