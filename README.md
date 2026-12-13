@@ -32,7 +32,7 @@ Coconut water and kernel derive from a single endosperm yet differ radically in 
 ## Data Availability
 
 - Raw and processed metabolomics data: MetaboLights deposition pending (no accession yet; not publicly retrievable there)
-- Processed matrices, analysis scripts, and supplementary tables were stated to be at `https://palm.suncx.top/data/metabolomics/`; availability at that address is unverified. This repository contains only the manuscript and figure files; matrices, scripts, and supplementary tables are not in this repository and remain to be deposited.
+- Processed matrices, analysis scripts, and supplementary tables were stated to be at `https://palm.suncx.top/data/metabolomics/`; checked on 2026-12-13, palm.suncx.top is reachable but currently hosts only the THESEUS tool and the 17-species PPR census, and does not host this study's processed matrices, analysis scripts, or supplementary tables. This statement will be updated once those materials are deposited. This repository contains only the manuscript and figure files; matrices, scripts, and supplementary tables are not in this repository and remain to be deposited.
 
 ## Related Repositories (CRI-CATAS Coconut Research Platform)
 
